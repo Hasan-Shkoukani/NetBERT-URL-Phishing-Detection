@@ -1,0 +1,11 @@
+torch
+transformers
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+matplotlib
+tldextract
+dnspython
+python-whois
