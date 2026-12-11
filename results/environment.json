@@ -1,0 +1,13 @@
+{
+ "python": "3.13.16",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4",
+ "quick_test": false,
+ "seeds": "[0, 1, 2, 3, 4]",
+ "epochs": 2,
+ "batch": 128,
+ "maxlen": 32,
+ "n_train": 182849,
+ "n_val": 7381,
+ "n_test": 14829
+}
