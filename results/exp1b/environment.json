@@ -1,0 +1,23 @@
+{
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "gpu": "Tesla T4",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "epochs": 2,
+ "batch": 128,
+ "maxlen": 32,
+ "variants": [
+  "NetBERT_focal",
+  "NetBERT_mean",
+  "NetBERT_tuned"
+ ],
+ "n_train": 182849,
+ "n_val": 7381,
+ "n_test": 14829
+}

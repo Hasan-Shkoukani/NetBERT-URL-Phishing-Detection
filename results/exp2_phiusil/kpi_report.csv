@@ -1,0 +1,5 @@
+KPI,measured,met
+F1 > 98.5 %,99.72 +- 0.01,True
+FPR < 0.5 %,0.024 +- 0.007,True
+"Inference < 10 ms/URL (p50, batch 1, model + tokenisation)",4.21 ms cuda; 31.73 ms cpu,True
+Fusion gain (network metadata),not tested here: PhiUSIIL has no DNS/WHOIS/TLS fields (see Experiment 1),

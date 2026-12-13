@@ -1,0 +1,21 @@
+{
+ "python": "3.13.16",
+ "torch": "2.11.0+cu130",
+ "gpu": "Tesla T4",
+ "quick_test": false,
+ "seeds": [
+  42,
+  123,
+  2025,
+  3407,
+  2026
+ ],
+ "epochs": 3,
+ "batch": 128,
+ "maxlen": 96,
+ "lr": 2e-05,
+ "n_train": 164759,
+ "n_val": 35305,
+ "n_test": 35306,
+ "data": "PhiUSIIL_Phishing_URL_Dataset.csv"
+}

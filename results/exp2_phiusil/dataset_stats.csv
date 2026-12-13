@@ -1,0 +1,4 @@
+split,n,phishing,legit,registered_domains
+train,164759,70902,93857,122025
+val,35305,17422,17883,23294
+test,35306,12196,23110,30190
